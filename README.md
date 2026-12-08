@@ -1,4 +1,4 @@
-# The promotion did not break delivery. The delivery system did.
+# Black Friday delivered badly. The worst month had no promotion.
 
 A study of 96,478 delivered orders on a Brazilian e-commerce marketplace, asking what actually costs a store its reviews and its customers.
 [olist-one-pager.pdf](olist-one-pager.pdf)
@@ -20,10 +20,12 @@ All analysis is SQL, in the sql/ folder, run against the raw tables with no pre-
 
 *2. That week delivered badly.* Late deliveries ran 19.4% in Black Friday week against 7.8% for the rest of the period: one order in five, against one in thirteen.
 
-*3. The reviews followed, and the lateness explains most of the gap.* Average review score that week was 3.85 against 4.17, and orders scoring one or two stars ran 19.8% against 12.6%. Split by delivery, orders that arrived on time scored 4.21 that week against 4.30 for the rest of the year, essentially the same number. Late orders scored 2.31 against 2.59. Holding that week's own scores fixed and substituting the normal share of late orders raises its average from 3.85 to 4.07, so about 69% of the gap is the higher share of late orders rather than anything the promotion did.
+*3. The reviews followed, and the lateness explains most of the gap.* Average review score that week was 3.85 against 4.17, and orders scoring one or two stars ran 19.8% against 12.6%. Split by delivery, orders that arrived on time scored 4.21 that week against 4.30 for the rest of the year, essentially the same number. Late orders scored 2.31 against 2.59. Holding that week's own scores fixed and substituting the normal share of late orders raises its average from 3.85 to 4.07, 3. so about 69% of the gap is the higher share of late orders, not a lower score for orders that arrived on time.
+
 ![Average review score by delivery outcome](charts/02_reviews.jpeg)
 
-*4. But volume is not what breaks delivery.* Across the twenty months with real volume the late rate ranges from 1.4% to 21.4%. In 2018 monthly volume sits between 6,099 and 7,069 delivered orders while the late rate swings from 1.4% in June to 21.4% in March. March 2018 was worse than Black Friday week, at the same monthly volume and with no promotion. The promotion coincided with a failure that happens anyway.
+*4. But volume does not explain the late rate. * Across the twenty months with real volume the late rate ranges from 1.4% to 21.4%. In 2018 monthly volume sits between 6,099 and 7,069 delivered orders while the late rate swings from 1.4% in June to 21.4% in March. March 2018 was worse than Black Friday week, at the same monthly volume and with no promotion. The promotion coincided with a failure that happens anyway. 
+
 ![Delivered orders per month against the late rate](charts/01_late_by_month.jpeg)
 
 *5. And the customers do not come back anyway.* Of 86,950 customers acquired between January 2017 and July 2018, 420 (0.48%) placed another delivered order in the following calendar month, and 1,683 of them (1.94%) ever placed another delivered order at any later point. The ones who do return do not become more loyal: for the January to July 2017 cohorts the next-month return rate falls from 0.47% in month 1 to 0.18% by month 12.
